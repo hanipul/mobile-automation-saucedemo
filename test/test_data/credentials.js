@@ -1,0 +1,16 @@
+const credentials = {
+    standardUser: {
+        username: 'standard_user',
+        password: 'secret_sauce'
+    },
+    lockedUser: {
+        username: 'locked_out_user',
+        password: 'secret_sauce'
+    },
+    invalidUser: {
+        username: 'invalid_user',
+        password: 'wrong_password'
+    }
+}
+
+module.exports = credentials
